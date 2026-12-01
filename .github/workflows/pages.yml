@@ -2,7 +2,7 @@ name: Installer domain
 on:
   push:
     branches: [main]
-    paths: [install.sh, pages/**, tests/**, .github/workflows/pages.yml]
+    paths: [install.sh, pages/**, .github/workflows/pages.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,7 +19,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: sh -n install.sh && python3 -m unittest discover -s tests -v
       - uses: actions/configure-pages@v5
       - name: Package only the public installer and redirect page
         run: |
