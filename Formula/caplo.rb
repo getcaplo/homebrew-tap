@@ -1,27 +1,27 @@
 class Caplo < Formula
   desc "Command-line interface for Caplo agents, tools, and workspaces"
   homepage "https://app.caplo.si"
-  version "0.11.0"
+  version "0.12.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/getcaplo/homebrew-tap/releases/download/v0.11.0/caplo_0.11.0_darwin_arm64.tar.gz"
-      sha256 "5b43e9e356a55c1783b7b30e456fca1f2eadcd1574441b1328a34051d95eb57f"
+      url "https://github.com/getcaplo/homebrew-tap/releases/download/v0.12.0/caplo_0.12.0_darwin_arm64.tar.gz"
+      sha256 "f8759726b314592ea09a116ffdbedaea2bee5b91de448493dc53be1a5586087b"
     end
     on_intel do
-      url "https://github.com/getcaplo/homebrew-tap/releases/download/v0.11.0/caplo_0.11.0_darwin_amd64.tar.gz"
-      sha256 "52041258b72d16f743fe747cb2863f0661fec9717521b86787309f247af72171"
+      url "https://github.com/getcaplo/homebrew-tap/releases/download/v0.12.0/caplo_0.12.0_darwin_amd64.tar.gz"
+      sha256 "7515563afab78994a9c3e70c1ed7706742b6101482f33fbeb953b05e46ba9732"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getcaplo/homebrew-tap/releases/download/v0.11.0/caplo_0.11.0_linux_arm64.tar.gz"
-      sha256 "2e4352d52c7a3a1692ce08c00bbc87b974e2f84fdff4991749ecee61f500377e"
+      url "https://github.com/getcaplo/homebrew-tap/releases/download/v0.12.0/caplo_0.12.0_linux_arm64.tar.gz"
+      sha256 "699ba468e5655a71a5f85a2a40563ee8cdd50bc93c7d1fe7815cafa67a638d3c"
     end
     on_intel do
-      url "https://github.com/getcaplo/homebrew-tap/releases/download/v0.11.0/caplo_0.11.0_linux_amd64.tar.gz"
-      sha256 "6e02d12aea654aafb7bd39392e050b3ca51e02ddc91a645bf0d7c65b8d657dc7"
+      url "https://github.com/getcaplo/homebrew-tap/releases/download/v0.12.0/caplo_0.12.0_linux_amd64.tar.gz"
+      sha256 "a34e9908c43b830bffba7218a85838e563473a3c80edc1a7695888a10508a7d3"
     end
   end
 
